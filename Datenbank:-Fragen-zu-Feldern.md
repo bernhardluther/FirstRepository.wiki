@@ -1,6 +1,6 @@
 # Zweck dieser Seite
 Bezüglich einiger Eigenschaften der Felder der Datenbank "snowplow" bestehen Zweifel.
-Andere betreffen sie Gesamtdatenbank.
+Andere betreffen die Gesamtdatenbank.
 Ziel dieser Seite ist die Verfifikation.
 Gerne in Form eines der folgenden drei möglichen Kommentare:
 

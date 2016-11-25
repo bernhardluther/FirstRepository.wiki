@@ -1,4 +1,4 @@
-# Fragen zu häufigen und wichtigen Feldern
+# Zweck dieser Seite
 Bezüglich einiger Eigenschaften der Felder der Datenbank "snowplow" bestehen Zweifel.
 Andere betreffen sie Gesamtdatenbank.
 Ziel dieser Seite ist die Verfifikation.

@@ -6,5 +6,5 @@ Text davor
 Text danach
 Bla
 Text davor
-<figure><img src="https://cloud.githubusercontent.com/assets/21330892/22202989/ff501926-e16a-11e6-99a4-6ccc50b9e513.png" alt="Einfügen nicht möglich"><figcaption>Abbildung 1: Boxplot Wasser</figcaption></figure> 
+<figure><img src="https://cloud.githubusercontent.com/assets/21330892/22202989/ff501926-e16a-11e6-99a4-6ccc50b9e513.png" alt="Kann Boxplot Wasser nicht einfügen"><figcaption>Abbildung 1: Boxplot Wasser</figcaption></figure> 
 Text danach
